@@ -3,6 +3,10 @@
 1
 2
 
+|Foo|bar|
+|---|---|
+|Demo|Foo|
+
 [Demo Page](wiki/Demo-page)
 
 ## This site is the home wiki for the VSCS Playbook. 
