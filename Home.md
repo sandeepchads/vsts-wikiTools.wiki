@@ -6,7 +6,8 @@
 |Foo|bar|
 |---|---|
 |Demo|Foo|
-|rock|Page|
+|rock|`Page`|
+|Code|noCode|
 
 [Demo Page](wiki/Demo-page)
 
