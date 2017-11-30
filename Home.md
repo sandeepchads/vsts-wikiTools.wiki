@@ -6,6 +6,7 @@
 |Foo|bar|
 |---|---|
 |Demo|Foo|
+|rock|Page|
 
 [Demo Page](wiki/Demo-page)
 
