@@ -1,4 +1,4 @@
-# Videos
+# What a beautiful HTML page
 
 <H3><font color="crimson"> Embedded Videos Sample</font></H3>
 
@@ -7,13 +7,6 @@
 <video src="https://www.w3schools.com/html/mov_bbb.mp4" width="400" controls />
 
 #### Embedded Video from inside
-
-<video src="https://mseng.visualstudio.com/b924d696-3eae-4116-8443-9a18392d8544/1077ac04-2705-4d13-bc52-7a70b7f5093c/_api/_versioncontrol/itemContent?repositoryId=0d32bfdc-56d7-4d3a-afe2-a5fc4011a0a7&path=.attachments/movie-b96e1595-376c-4302-96b5-593023533663.mp4" width="400" controls>
-</video>
-
-##### Used to upload
-
-[movie.mp4](.attachments/movie-b96e1595-376c-4302-96b5-593023533663.mp4)
 
 # Rich Text
 
