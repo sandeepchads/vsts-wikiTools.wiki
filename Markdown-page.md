@@ -1,7 +1,5 @@
 # What a beautiful HTML page
 
-# Rich Text
-
 <H3><font color="crimson">Text Formats</font></H3>
 
   <h1>United states of America</h1>
