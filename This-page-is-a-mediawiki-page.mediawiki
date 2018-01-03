@@ -1,0 +1,17 @@
+
+
+Welcome to the guided tours section. Here, our aspiration is to provide structured introductions of important topics for the team, based on your discipline and technology domain. At this stage, our contributors have been focused on lower level sections, but the vscsplaybook team would be happy to work with new contributors who would like to get tour documents rolling.
+
+==New Hire Guided Tour==
+*[[New Hire General Information]]
+
+=== Discipline Specific Training ===
+*[[New Hire Manual (PM)|PM]]
+*[[New Hire Manual (Engineer)|Engineer]]
+* Team Specific
+**[[New Hire Manual (SE)|Service Engineer]]
+
+==Specialist Topic Tutorials==
+*[[Playbook Contributor Guided Tour]]
+*[[Ibiza Guided Tour]]
+*[[DRI Training Guided Tour]]
