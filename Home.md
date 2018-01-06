@@ -3,6 +3,4 @@
 ![](https://github.com/sandeepchads/vsts-wikiTools/blob/master/Customers.PNG)
 Contact us: social_feedback@tessythomas.com
 
-#Updated page from VSCode
-
 
