@@ -1,39 +1,9 @@
-# Structure
-- git repo in the backend
+# SIMPLIFIED GETTING STARTED
 
-# Simplified View
-- Footers
-- Revisions
-- Side bar
-- Deep links
+# GREAT FOR POWER USERS AND SIMPLE DOCUMENTATION REQUIREMENTS
 
-#Edit
-- Multi-wiki support
-- Katex
-- HTML
+# POWERFUL DISCOVERY
 
-wikipedia
-- page renames work flawlessly
-	- Draw.io
-	- 3D images
-	
-Maintenance
-- revisions
-- all pages
-- revert
+# COMMUNITY IS GROWING WIKI - EXTENSIONS
 
-
-Collab
-- comments
-- fork?
-- offline repo
-- profile shows wiki contri
-
-Search and discovery
-- tag based search
-- search across all wikis
-
-Github.io
-- Customized wiki
-
-Don't want it - turn it off
+# MANGEABILITY
